@@ -1,10 +1,10 @@
-# Heart Disease Analysis Dashboard - PowerBI
+# 🫀Heart Disease Analysis Dashboard - PowerBI
  
 ## Project Overview:
 This Project analyzes risk of getting heart disease with Power BI to uncover insights using patients Habits, Lifestyle and Behaviour.
 This dashboard is divided into three views: Overview, RiskFactor Analysis, Lifestyle & Outcomes.
 
-### Goals:
+### 🎯Goals:
 
 #### 1. Monitor Key Health Indicators:
     
@@ -25,7 +25,7 @@ Examine factors such as exercise habits, alcohol consumption, sleep, and physica
 #### 5. Enable Preventive Healthcare Decisions
 Provide actionable insights to help healthcare professionals identify high-risk individuals and recommend early interventions.
 
-### Results / Insights:
+### 📈Results / Insights:
 #### 1. Older Age Group Has Highest Heart Disease Cases:
 Old-age individuals contribute ~49% of cases, indicating age as a major risk factor.
 #### 2. Gender Distribution is Nearly Equal:
@@ -42,7 +42,7 @@ Physical inactivity (~32.76%) and high alcohol consumption (~24.29%) are notable
 Lower exercise levels correlate with higher heart disease cases
 
 
-### Dashboard:
+### 📊Dashboard:
 #### 1. Overview:
 <img width="1301" height="727" alt="Image" src="https://github.com/user-attachments/assets/9d5a2b23-a38b-41a2-b0b6-961d8b2f1d7e" />
 
@@ -52,9 +52,9 @@ Lower exercise levels correlate with higher heart disease cases
 #### 3. LifeStyle & Outcomes:
 <img width="1301" height="727" alt="Image" src="https://github.com/user-attachments/assets/72d2be15-8620-4c21-9ed7-847a5d42fe37" />
 
-### Tools Used:
-1. Power BI for dashboarding and Visualization
+### ⚙️Tools Used:
+- Power BI for dashboarding and Visualization
 
-2. SQL/Excel for data preparation
+- SQL/Excel for data preparation
 
-3. DAX for Calculated Measures
+- DAX for Calculated Measures
